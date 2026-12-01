@@ -59,4 +59,4 @@ cmake --build --preset x64-release
 ---
 
 ## License
-This project is licensed under the terms of the MIT license. Therefore, it's free for use or modification. See the [LICENSE](https://github.com/cuberoy/OptiRest/blob/main/LICENSE) for more info.
+This project is licensed under the terms of the MIT license. Therefore, it's free for use or modification. See the [LICENSE](https://github.com/cuberoy/OptiRest/blob/master/LICENSE) for more info.
