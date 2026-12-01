@@ -1,0 +1,56 @@
+# ===========================
+# Visual Studio & IDE Files
+# ===========================
+.vs/
+*.user
+*.suo
+*.db
+*.ipch
+*.log
+.idea/
+.cache/
+
+# ===========================
+# CMake & Build Outputs
+# ===========================
+out/
+build/
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# ===========================
+# Compiled Binaries & Objects
+# ===========================
+*.exe
+*.dll
+*.lib
+*.so
+*.dylib
+*.obj
+*.o
+*.pdb
+*.ilk
+*.dat
+
+# ===========================
+# vcpkg (Manifest Mode)
+# ===========================
+vcpkg_installed/
+.vcpkg-root
+
+# ===========================
+# OS Generated Files
+# ===========================
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Environment Variables
+# ===========================
+.env*
